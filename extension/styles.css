@@ -1,0 +1,110 @@
+/* PhishGuard Styles */
+
+/* Main Bar */
+#pg-guardian-bar {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  margin-bottom: 10px;
+  z-index: 0;
+  position: relative;
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+/* Status Colors */
+.pg-safe { background-color: #ECFDF5; color: #065F46; border-left: 6px solid #10B981; }
+.pg-warning { background-color: #FFFBEB; color: #92400E; border-left: 6px solid #F59E0B; }
+.pg-danger { background-color: #FEF2F2; color: #991B1B; border-left: 6px solid #EF4444; }
+.pg-loading { background-color: #EFF6FF; color: #1E40AF; border-left: 6px solid #3B82F6; }
+
+/* Header Row */
+.pg-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.pg-title {
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Buttons */
+.pg-btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 12px;
+  transition: background-color 0.2s;
+}
+
+.pg-btn-delete {
+  background: #DC2626;
+  color: white;
+  margin-right: 10px;
+}
+
+.pg-btn-delete:hover {
+  background: #B91C1C;
+}
+
+.pg-btn-details {
+  background: transparent;
+  border: 1px solid currentColor;
+  color: inherit;
+}
+
+.pg-btn-details:hover {
+  background: rgba(0,0,0,0.05);
+}
+
+/* Expandable Drawer */
+.pg-drawer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background: rgba(255,255,255,0.6);
+}
+
+.pg-drawer.open {
+  max-height: 200px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.pg-content {
+  padding: 15px 20px;
+  font-size: 13px;
+}
+
+.pg-reason {
+  margin-bottom: 8px;
+}
+
+.pg-tag {
+  background: rgba(0,0,0,0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 11px;
+  margin-right: 5px;
+}
+
+/* Loading animation */
+.pg-loading .pg-title span:first-child {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

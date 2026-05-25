@@ -1,0 +1,107 @@
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights (too large for GitHub)
+phish_model/
+
+# Training data / large arrow datasets
+phish_dataset/
+data/
+data_holdout/
+valid_raw/
+holdout_1pct/
+holdout_5pct/
+tmp/
+
+# Real-mode data folders (keep scripts in real_mode/ but skip raw mail dumps)
+real_mode/real_phish/
+real_mode/real_legit/
+
+# Zipped duplicates
+*.zip
+
+# Project tree dump (14MB)
+project_tree.txt
+
+# Older / backup rule_wrapper versions
+rule_wrapper_backup_*.py
+rule_wrapper_v3.py
+rule_wrapper_v3_1.py
+rule_wrapper_v3_1_current_backup.py
+rule_wrapper_v3_too_strict.py
+
+# Intermediate prediction outputs (keep only final ones)
+preds_A_*.csv
+preds_A_*.json
+preds_B_*.csv
+preds_B_*.json
+preds_C_*.csv
+preds_C_*.json
+preds_calib.*
+preds_e1_*.csv
+preds_e1_*.json
+preds_fix_doc_*.csv
+preds_fix_doc_*.json
+preds_ft_*.csv
+preds_gate*.csv
+preds_gate*.json
+preds_global_baseline.*
+preds_lock_*.csv
+preds_lock_*.json
+preds_login_gate.csv
+preds_round*.csv
+preds_rules_*.csv
+preds_safehosts_*.csv
+preds_safehosts_*.json
+preds_softdoc_*.csv
+preds_softdoc_*.json
+preds_thr*.csv
+preds_tuned_*.csv
+preds_tuned_*.json
+preds_v2_*.csv
+preds_v2_*.json
+preds_v3_*.csv
+preds_v3_*.json
+preds_he_e1*.csv
+preds_he_e1*.json
+preds_he_expanded_*.csv
+preds_he_expanded_*.json
+preds_he_relaxed_*.csv
+preds_he_relaxed_*.json
+preds_he_t0*.csv
+preds_he_t0*.json
+preds_he_v2.*
+preds_he_final.*
+preds_he_strict.*
+preds_he_current.*
+preds_he_improved.*
+preds_he_langaware.*
+preds_heb_relaxed.*
+preds_final_check.*
+preds_final_global.*
+preds_MVP.csv
+preds_MVP.json
+preds_MVP_locked.*
+preds_MVP_global.*
+preds_MVP_final_hebrew_aware.*
+preds_all.*
+
+# Misc
+_ul
+Phishguard/

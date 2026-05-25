@@ -1,0 +1,16 @@
+torch
+transformers
+datasets
+scikit-learn
+numpy
+pandas
+tqdm
+joblib
+matplotlib
+flask
+flask-cors
+langdetect
+tabulate
+requests
+beautifulsoup4
+sentencepiece
